@@ -242,6 +242,11 @@
     },
     {
       "external_id": null,
+      "procedure_id": "23000054780000002932",
+      "source_updated_at": "2026-11-27T08:15:35.179000Z"
+    },
+    {
+      "external_id": null,
       "procedure_id": "21000005000000034662",
       "source_updated_at": "2026-11-27T09:23:01.077000Z"
     },
@@ -249,6 +254,11 @@
       "external_id": null,
       "procedure_id": "21000005000000034670",
       "source_updated_at": "2026-11-27T09:23:31.407000Z"
+    },
+    {
+      "external_id": null,
+      "procedure_id": "21000005000000034669",
+      "source_updated_at": "2026-11-27T09:32:37.865000Z"
     },
     {
       "external_id": "24000035330000000638:14",
@@ -276,7 +286,7 @@
       "source_updated_at": "2026-11-27T14:00:39.570000Z"
     }
   ],
-  "generated_at": "2026-11-29T07:25:01.314721Z",
+  "generated_at": "2026-11-29T20:30:10.954227Z",
   "lots": [
     {
       "assets": [
@@ -3248,6 +3258,96 @@
       "assets": [
         {
           "address": "г. Москва, вн.тер.г. муниципальный округ Бескудниковский, б-р Бескудниковский, дом 19 стр. 1",
+          "area_m2": 15.2,
+          "cadastral_number": null,
+          "external_id": "21000002970000001067:1:21000002970000001067:1",
+          "kind": "parking",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Собственность субъектов РФ"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Гаражи и машиноместа"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "Согласно документации об аукционе"
+        }
+      ],
+      "category": "parking",
+      "deadline": "2027-01-28T12:00:00Z",
+      "deposit_minor": 27041400,
+      "description": "Продажа имущества, находящегося в оперативном управлении ГБУ «Жилищник Бескудниковского района», по адресу: г. Москва, Бескудниковский бульвар, дом 19, строение 1, площадь 15,2 кв.м, подвал 4, машино-место 896 Кадастровый номер 77:09:0002026:1660",
+      "documents": [
+        {
+          "title": ".Проект договора.16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09643bb4c62f5f56deb58a"
+        },
+        {
+          "title": "Машино-место.Распоряжение Департамента городского имущества города Москвы.16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09643cb4c62f5f56deb58d"
+        },
+        {
+          "title": "Машино-место.Форма заявки на участие.16971856.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09643cb4c62f5f56deb590"
+        },
+        {
+          "title": ".Памятка победителя.16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09643dcf115f0137903ab1"
+        },
+        {
+          "title": "Машино-место.Лотовая документация.16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09643ecf115f0137903ab5"
+        },
+        {
+          "title": "Машино-место.Поэтажный план БТИ.16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09643eece58f45c496ee1a"
+        },
+        {
+          "title": "Машино-место.Список помещений объекта по БТИ (экспликация).16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09643fb4c62f5f56deb593"
+        },
+        {
+          "title": "Машино-место.Выписка ЕГРН.16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b096440b4c62f5f56deb59c"
+        },
+        {
+          "title": "Машино-место.Отчет об оценке.16971856.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b096445fd529e6d7d7d611e"
+        },
+        {
+          "title": "Машино-место.Фото объекта.16971856.zip",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b096446b4c62f5f56deb5a7"
+        }
+      ],
+      "external_id": "21000002970000001067:1",
+      "municipality": "vn-ter-g-munitsipalnyy-okrug-beskudnikovskiy",
+      "municipality_name": "вн.тер.г. муниципальный округ Бескудниковский",
+      "organizer": "ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ УЧРЕЖДЕНИЕ ГОРОДА МОСКВЫ \"ЖИЛИЩНИК БЕСКУДНИКОВСКОГО РАЙОНА\"",
+      "platform_url": null,
+      "price_minor": 135207000,
+      "procedure": "municipal",
+      "procedure_id": "21000002970000001067",
+      "region": "moskva",
+      "region_name": "Москва",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T11:28:08.392000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000002970000001067",
+      "status": "accepting",
+      "title": "Продажа имущества, находящегося в оперативном управлении ГБУ «Жилищник Бескудниковского района», по адресу: г. Москва, Бескудниковский бульвар, дом 19, строение 1, площадь 15,2 кв.м, подвал 4, машино-место 896 Кадастровый номер 77:09:0002026:1660",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
+          "address": "г. Москва, вн.тер.г. муниципальный округ Бескудниковский, б-р Бескудниковский, дом 19 стр. 1",
           "area_m2": 15.0,
           "cadastral_number": null,
           "external_id": "21000002970000001068:1:21000002970000001068:1",
@@ -3962,6 +4062,164 @@
       "source_url": "https://torgi.gov.ru/new/public/notices/view/21000002970000001075",
       "status": "accepting",
       "title": "Продажа имущества, находящегося в оперативном управлении ГБУ «Жилищник Бескудниковского района», по адресу: г. Москва, Бескудниковский бульвар, дом 19, строение 1, площадь 15,0 кв.м, подвал 4, машино-место 899 Кадастровый номер 77:09:0002026:1663",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
+          "address": "обл. Московская, г.о. Черноголовка, д. Беседы, ул. Весенняя Российская Федерация, Московская область, городской округ Черноголовка, деревня Беседы, ул. Весенняя, земельный участок 2Б",
+          "area_m2": 1082.0,
+          "cadastral_number": "50:16:0202001:625",
+          "external_id": "21000004710000022994:1:50:16:0202001:625",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Вид разрешённого использования земельного участка",
+          "value": "Для индивидуального жилищного строительства"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно Извещению о проведении аукциона"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор купли-продажи земельного участка"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-12T15:00:00Z",
+      "deposit_minor": 31914672,
+      "description": "Аукцион в отношении земельного участка с КН 50:16:0202001:625",
+      "documents": [
+        {
+          "title": "выписка из ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba669348a56a25174c3b"
+        },
+        {
+          "title": "19870146931_auto_si.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba653bcd4351ff3dc5ea"
+        },
+        {
+          "title": "Проект ДКП.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba65bf2e99391bcc7991"
+        },
+        {
+          "title": "письмо администрации.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba643c98a14fc3da6413"
+        },
+        {
+          "title": "акт осмотра.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba643c98a14fc3da640f"
+        },
+        {
+          "title": "ПЗЗ с терзоной Ж-2.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba633c98a14fc3da6406"
+        },
+        {
+          "title": "ГПЗУ.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba623c98a14fc3da63f9"
+        },
+        {
+          "title": "торги пост 72.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba5f9348a56a25174c0f"
+        },
+        {
+          "title": "Инструкция ЛКА 2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba543c98a14fc3da63dd"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba54bf2e99391bcc7988"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba52bf2e99391bcc7981"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-ЧГ_26-269.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6979ba503c98a14fc3da63d9"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 26.02.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/69a006a7363bae2a849e3b84"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 30/03/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/69ca652ed0ee38567a7c11ff"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 27/04/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/69ef10843eacb7407ecaedda"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 27.05.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a16c87badc8b562ffd753bb"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 24/06/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a3b9b3900cd9f3942b5172b"
+        },
+        {
+          "title": "Извещение № ПЗЭ-ЧГ/26-269.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a560a46a0f456669d7b007f"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 10/08/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a79cba946e63b6e2e38c7d4"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 02.09.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a981b037d8acd58833ee7b2"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 24.09.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ab5100f42b04d7772dfb1ac"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 27.10.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ae0a3a49408ae5868b7af7a"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ЧГ/26-269 от 27/11/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0937326823094b6575f60d"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-ЧГ_26-269.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b093732fd529e6d7d7d1e41"
+        }
+      ],
+      "external_id": "21000004710000022994:1",
+      "municipality": "g-o-chernogolovka",
+      "municipality_name": "г.о. Черноголовка",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 106382240,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000022994",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T08:15:23.760000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000022994",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:16:0202001:625",
       "transaction": "sale"
     },
     {
@@ -11461,6 +11719,140 @@
     {
       "assets": [
         {
+          "address": "обл. Московская, г.о. Ступино, д. Каменищи Российская Федерация, Московская область, городской округ Ступино, деревня Каменищи",
+          "area_m2": 428.0,
+          "cadastral_number": "50:33:0010463:586",
+          "external_id": "21000004710000026038:1:50:33:0010463:586",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Основной вид разрешенного использования",
+          "value": "Для ведения личного подсобного хозяйства (приусадебный земельный участок)"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно Извещению о проведении аукциона"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор купли-продажи земельного участка"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-13T15:00:00Z",
+      "deposit_minor": 21697460,
+      "description": "Аукцион в отношении земельного участка с КН 50:33:0010463:586",
+      "documents": [
+        {
+          "title": "Письмо администрации.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a4375ab743f8c577589a43a"
+        },
+        {
+          "title": "Выписка из ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a4375a8743f8c577589a431"
+        },
+        {
+          "title": "109170652 АДМИНИСТРАЦИЯ 586.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a43759d743f8c577589a42a"
+        },
+        {
+          "title": "Акт осмотра.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a43759247e0586447a4787c"
+        },
+        {
+          "title": "АвтоСИ.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a43759159815b32f951001e"
+        },
+        {
+          "title": "проект ДКП 24.06.26.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a43759047e0586447a4786c"
+        },
+        {
+          "title": "Решение о проведении торгов № 2516-п от 29.06.2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a437590743f8c577589a3e6"
+        },
+        {
+          "title": "Инструкция ЛКА 2025.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a43758c59815b32f9510018"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a43758a47e0586447a47866"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a437587743f8c577589a3de"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-СТУ_26-3365.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a437582743f8c577589a3c9"
+        },
+        {
+          "title": "Извещение № ПЗЭ-СТУ/26-3365.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a575209a0f456669d7bbbe4"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-3365 от 10/08/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a799345ac85246d2d7c8759"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-3365 от 02/09/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a97ee039dea7a6862409f26"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-3365 от 24.09.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ab4e5f3bdb1b03a5340466a"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-3365 от 28.10.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ae1c0f2bc9e486b296fab56"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-СТУ_26-3365.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a15cfd529e6d7d7da6d0"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-3365 от 27/11/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a15bece58f45c497318e"
+        }
+      ],
+      "external_id": "21000004710000026038:1",
+      "municipality": "g-o-stupino",
+      "municipality_name": "г.о. Ступино",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 21697460,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000026038",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T15:50:54.793000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000026038",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:33:0010463:586",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
           "address": "обл. Московская, м.о. Рузский, д. Пахомьево Московская область, м.о. Рузский, д Пахомьево",
           "area_m2": 2246.0,
           "cadastral_number": "50:19:0030505:635",
@@ -17523,6 +17915,136 @@
     {
       "assets": [
         {
+          "address": "обл. Московская, г.о. Ступино, д. Авдулово-2 Московская область, г.о. Ступино, д Авдулово-2",
+          "area_m2": 1499.0,
+          "cadastral_number": "50:33:0030434:399",
+          "external_id": "21000004710000026701:1:50:33:0030434:399",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Основной вид разрешенного использования",
+          "value": "Для индивидуального жилищного строительства"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно извещению о проведении аукциона"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор купли-продажи земельного участка"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-13T15:00:00Z",
+      "deposit_minor": 90876875,
+      "description": "Аукцион в отношении земельного участка с КН 50:33:0030434:399",
+      "documents": [
+        {
+          "title": "Выписка из ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a6749345ff0f122a605ff91"
+        },
+        {
+          "title": "ГПЗУ.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a67493475591717f5a7c5cd"
+        },
+        {
+          "title": "Письмо Администрации от 20.07.2026 №150исх-1852_1.2.5-2.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a6749315ff0f122a605ff8e"
+        },
+        {
+          "title": "Акт осмотра .pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a67493075591717f5a7c5b9"
+        },
+        {
+          "title": "21004740241_auto_si.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a67492ef4fed970e8e80c6d"
+        },
+        {
+          "title": "Проект ДКП ++.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a67492df4fed970e8e80c4b"
+        },
+        {
+          "title": "Решение о проведении торгов от 27.07.2026 №2920-п.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a67492d75591717f5a7c5a2"
+        },
+        {
+          "title": "Инструкция ЛКА 2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a674927fa92be5dbd00e49d"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a67492675591717f5a7c58b"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a67492575591717f5a7c584"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-СТУ_26-4034.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a674911f4fed970e8e80ad5"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-4034 от 12/08/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a7c4fadac85246d2d7e390e"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-4034 от 03.09.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9939e57d8acd58833f8ad5"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-4034 от 25/09/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ab6543542b04d7772e0a3e2"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-4034 от 28.10.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ae1c2cc2f7b6978b672d540"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-СТУ/26-4034 от 27/11/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a377ece58f45c4973243"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-СТУ_26-4034.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37610c9283f39663664"
+        }
+      ],
+      "external_id": "21000004710000026701:1",
+      "municipality": "g-o-stupino",
+      "municipality_name": "г.о. Ступино",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 90876875,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000026701",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T16:00:36.250000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000026701",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:33:0030434:399",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
           "address": "обл. Московская, м.о. Можайский, д. Новопоречье 143263, Российская Федерация, Московская область, Можайский муниципальный округ, деревня Новопоречье",
           "area_m2": 1200.0,
           "cadastral_number": "50:18:0050120:908",
@@ -21183,6 +21705,258 @@
     {
       "assets": [
         {
+          "address": "обл. Московская, м.о. Шаховская, д. Рождествено Московская область, м.о Шаховская, д Рождествено",
+          "area_m2": 2093.0,
+          "cadastral_number": "50:06:0040306:2920",
+          "external_id": "21000004710000027286:1:50:06:0040306:2920",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Основной вид разрешенного использования",
+          "value": "Для индивидуального жилищного строительства"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно Извещению о проведении аукциона"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор купли-продажи земельного участка"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-13T15:00:00Z",
+      "deposit_minor": 12594418,
+      "description": "Аукцион в отношении земельного участка с КН 50:06:0040306:2920",
+      "documents": [
+        {
+          "title": "Проект договора купли-продажи.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841df057a2662b55254540"
+        },
+        {
+          "title": "20371602591_auto_si.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841defac85246d2d8196da"
+        },
+        {
+          "title": "Письмо Администрации от 10.08.2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841dee8df4bd68b4598fa3"
+        },
+        {
+          "title": "ГПЗУ.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841ded57a2662b55254539"
+        },
+        {
+          "title": "Выписка из ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841deb49dea669cbabe257"
+        },
+        {
+          "title": "Акт осмотра.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841dea49dea669cbabe254"
+        },
+        {
+          "title": "Решение о проведении торгов.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841de849dea669cbabe244"
+        },
+        {
+          "title": "Инструкция ЛКА 2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841dcdac85246d2d819691"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841dcc8df4bd68b4598f6b"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841dcb57a2662b552544ea"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-ШАХ_26-4618.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a841dc949dea669cbabe21b"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4618 от 03/09/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a993cb57d8acd58833f8f96"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4618 от 25/09/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ab6565473b1b01331fdcf7f"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4618 от 28/10/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ae1c933a64efa5522543942"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4618 от 27/11/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098dacece58f45c49726e3"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-ШАХ_26-4618.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098dadfd529e6d7d7d98df"
+        }
+      ],
+      "external_id": "21000004710000027286:1",
+      "municipality": "m-o-shahovskaya",
+      "municipality_name": "м.о. Шаховская",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 62972091,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000027286",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T16:12:59.535000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000027286",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:06:0040306:2920",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
+          "address": "обл. Московская, м.о. Шаховская, д. Куколово Московская область, м.о Шаховская, д Куколово",
+          "area_m2": 1922.0,
+          "cadastral_number": "50:06:0100502:515",
+          "external_id": "21000004710000027287:1:50:06:0100502:515",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Основной вид разрешенного использования",
+          "value": "Для индивидуального жилищного строительства"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно Извещению о проведении аукциона"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор купли-продажи земельного участка"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-13T15:00:00Z",
+      "deposit_minor": 9177934,
+      "description": "Аукцион в отношении земельного участка с КН 50:06:0100502:515",
+      "documents": [
+        {
+          "title": "20370073941_auto_si.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f6eac85246d2d81afbd"
+        },
+        {
+          "title": "Проект договора купли-продажи.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f6eac85246d2d81afb9"
+        },
+        {
+          "title": "Письмо Администрации от 07.08.2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f6d8df4bd68b459a574"
+        },
+        {
+          "title": "ГПЗУ.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f6dac85246d2d81afb6"
+        },
+        {
+          "title": "Выписка из ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f6b57a2662b55255ea2"
+        },
+        {
+          "title": "Акт осмотра.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f6b49dea669cbabfaef"
+        },
+        {
+          "title": "Решение о проведении торгов.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f6849dea669cbabfad7"
+        },
+        {
+          "title": "Инструкция ЛКА 2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f5249dea669cbabfa71"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f5149dea669cbabfa68"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f5049dea669cbabfa61"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-ШАХ_26-4625.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a842f4f57a2662b55255e2e"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4625 от 03.09.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a993d699ae4a26bdc6307c4"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4625 от 25/09/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ab6565c73b1b01331fdcf8f"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4625 от 28/10/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ae1c9582f7b6978b672e09e"
+        },
+        {
+          "title": "Изменения в Извещение № ПЗЭ-ШАХ/26-4625 от 27/11/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098dc0ece58f45c49726fd"
+        },
+        {
+          "title": "Извещение+№+ПЗЭ-ШАХ_26-4625.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098dbffd529e6d7d7d9952"
+        }
+      ],
+      "external_id": "21000004710000027287:1",
+      "municipality": "m-o-shahovskaya",
+      "municipality_name": "м.о. Шаховская",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 45889672,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000027287",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T16:13:41.925000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000027287",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:06:0100502:515",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
           "address": "обл. Московская, г.о. Щёлково, с. Рязанцы Московская область, г Щёлково, с Рязанцы",
           "area_m2": 772.0,
           "cadastral_number": "50:14:0010209:1070",
@@ -24176,6 +24950,132 @@
       "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000027876",
       "status": "accepting",
       "title": "Аукцион в отношении земельного участка с КН 50:47:0080304:467",
+      "transaction": "rent_unspecified"
+    },
+    {
+      "assets": [
+        {
+          "address": "обл. Московская, г.о. Ступино, д. Николо-Тители Московская область, г.о. Ступино, д Николо-Тители",
+          "area_m2": 1015.0,
+          "cadastral_number": "50:33:0020377:531",
+          "external_id": "21000004710000027877:1:50:33:0020377:531",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Основной вид разрешенного использования",
+          "value": "Для ведения личного подсобного хозяйства (приусадебный земельный участок)"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор аренды земельного участка"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно извещению о проведении аукциона"
+        },
+        {
+          "title": "Срок аренды земельного участка - лет",
+          "value": "20"
+        },
+        {
+          "title": "Срок аренды земельного участка - месяцев",
+          "value": "0"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-13T15:00:00Z",
+      "deposit_minor": 3414800,
+      "description": "Аукцион в отношении земельного участка с КН 50:33:0020377:531",
+      "documents": [
+        {
+          "title": "113327606 АДМИНИСТРАЦИЯ 531.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e715f2e39753d02a88f26"
+        },
+        {
+          "title": "21093889101_auto_si.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e715acd3ab072ed08dc38"
+        },
+        {
+          "title": "Выписка из ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e715a2e39753d02a88f10"
+        },
+        {
+          "title": "Акт осмотра с доработки.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e7159cd3ab072ed08dc2f"
+        },
+        {
+          "title": "ПРОЕКТ ДА ИТОГ.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e7155dbbcea789bee3c03"
+        },
+        {
+          "title": "Письмо администрации с дораб..pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e71552e39753d02a88f06"
+        },
+        {
+          "title": "Решение о проведении торгов № 3526-п от 04.09.2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e715499446c1a6f8e5e9b"
+        },
+        {
+          "title": "Извещение+№+АЗГЭ-СТУ_26-5208.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e713499446c1a6f8e5e3b"
+        },
+        {
+          "title": "Инструкция ЛКА 2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e713799446c1a6f8e5e4b"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e713699446c1a6f8e5e42"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9e7136dbbcea789bee3bda"
+        },
+        {
+          "title": "Изменения в Извещение № АЗГЭ-СТУ/26-5208 от 23.09.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ab3a43abdb1b03a533f6cb8"
+        },
+        {
+          "title": "Изменения в Извещение № АЗГЭ-СТУ/26-5208 от 27.10.2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6ae0a91d2f7b6978b671da4f"
+        },
+        {
+          "title": "Изменения в Извещение № АЗГЭ-СТУ/26-5208 от 27/11/2026.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a42bfd529e6d7d7da78f"
+        }
+      ],
+      "external_id": "21000004710000027877:1",
+      "municipality": "g-o-stupino",
+      "municipality_name": "г.о. Ступино",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 3414800,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000027877",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Аренда — период начальной платы уточняется в извещении",
+      "source_updated_at": "2026-11-27T16:02:43.772000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000027877",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:33:0020377:531",
       "transaction": "rent_unspecified"
     },
     {
@@ -69901,6 +70801,120 @@
     {
       "assets": [
         {
+          "address": "обл. Московская, г.о. Мытищи Российская Федерация, Московская область, г.о. Мытищи, г. Мытищи, ул. Центральная, з/у 44Б",
+          "area_m2": 532.0,
+          "cadastral_number": "50:12:0100504:559",
+          "external_id": "21000004710000030150:1:50:12:0100504:559",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Основной вид разрешенного использования",
+          "value": "Для индивидуального жилищного строительства"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор аренды земельного участка"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно Извещению о проведении аукциона"
+        },
+        {
+          "title": "Срок аренды земельного участка - лет",
+          "value": "20"
+        },
+        {
+          "title": "Срок аренды земельного участка - месяцев",
+          "value": "0"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-13T15:00:00Z",
+      "deposit_minor": 88000000,
+      "description": "Аукцион в отношении земельного участка с КН 50:12:0100504:559",
+      "documents": [
+        {
+          "title": "АвтоСИ.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b11fd529e6d7d7da2dd"
+        },
+        {
+          "title": "Проект договора аренды.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b11b4c62f5f56def493"
+        },
+        {
+          "title": "Акт осмотра .pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b1010c9283f396633ae"
+        },
+        {
+          "title": "Письмо Администрации городского округа Мытищи МО от 20.11.2026 № И-18224.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b0fece58f45c4972f1f"
+        },
+        {
+          "title": "Выписка из ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b0ffd529e6d7d7da2d8"
+        },
+        {
+          "title": "P001-3399148073-116810369 от 07.10.2026_559.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b0d10c9283f3966339a"
+        },
+        {
+          "title": "Постановление Администрации городского округа Мытищи МО № 4167 от 26.11.2026 (1).pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b0e10c9283f396633a1"
+        },
+        {
+          "title": "Инструкция ЛКА 2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b0bece58f45c4972f1b"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b0bfd529e6d7d7da2d4"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b09fd529e6d7d7da2c4"
+        },
+        {
+          "title": "Извещение+№+АЗГЭ-МЫТ_26-7537.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b099b09b4c62f5f56def490"
+        }
+      ],
+      "external_id": "21000004710000030150:1",
+      "municipality": "region-wide",
+      "municipality_name": "Московская область",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 88000000,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000030150",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Аренда — период начальной платы уточняется в извещении",
+      "source_updated_at": "2026-11-27T15:57:09.118000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000030150",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:12:0100504:559",
+      "transaction": "rent_unspecified"
+    },
+    {
+      "assets": [
+        {
           "address": "обл. Московская, м.о. Дмитровский, д. Настасьино Российская Федерация, Московская область, муниципальный округ Дмитровский, деревня Настасьино",
           "area_m2": 1682.0,
           "cadastral_number": "50:04:0210502:1609",
@@ -70474,6 +71488,120 @@
       "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000030155",
       "status": "accepting",
       "title": "Аукцион в отношении земельного участка с КН 50:29:0010402:3164",
+      "transaction": "rent_unspecified"
+    },
+    {
+      "assets": [
+        {
+          "address": "обл. Московская, г.о. Наро-Фоминский, д. Орешково, пер. Луговой Российская Федерация, Московская область, г.о. Наро-Фоминский, д. Орешково",
+          "area_m2": 1308.0,
+          "cadastral_number": "50:26:0061104:612",
+          "external_id": "21000004710000030156:1:50:26:0061104:612",
+          "kind": "zemlya",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Государственная собственность (неразграниченная)"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Земли населенных пунктов"
+        },
+        {
+          "title": "Основной вид разрешенного использования",
+          "value": "Для индивидуального жилищного строительства"
+        },
+        {
+          "title": "Вид договора",
+          "value": "Договор аренды земельного участка"
+        },
+        {
+          "title": "Ограничения прав на земельный участок",
+          "value": "Согласно Извещению о проведении аукциона"
+        },
+        {
+          "title": "Срок аренды земельного участка - лет",
+          "value": "20"
+        },
+        {
+          "title": "Срок аренды земельного участка - месяцев",
+          "value": "0"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "ТОЛЬКО ДЛЯ ГРАЖДАН - ФИЗИЧЕСКИХ ЛИЦ (НЕ ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ)"
+        }
+      ],
+      "category": "zemlya",
+      "deadline": "2027-01-13T15:00:00Z",
+      "deposit_minor": 17331654,
+      "description": "Аукцион в отношении земельного участка с КН 50:26:0061104:612",
+      "documents": [
+        {
+          "title": "АвтоСи.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a38010c9283f3966368a"
+        },
+        {
+          "title": "ГПЗУ.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a38010c9283f39663686"
+        },
+        {
+          "title": "ЕГРН.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37e10c9283f39663675"
+        },
+        {
+          "title": "проект ДА.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37d10c9283f39663671"
+        },
+        {
+          "title": "Акт осмотра Орешково.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37ab4c62f5f56def709"
+        },
+        {
+          "title": "письмо Администрации Орешково.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a379b4c62f5f56def6fb"
+        },
+        {
+          "title": "решение о проведение торгов.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37dfd529e6d7d7da782"
+        },
+        {
+          "title": "Инструкция ЛКА 2026.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37dece58f45c497324c"
+        },
+        {
+          "title": "Инструкция_по_регистрации_физ_лица.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37c10c9283f3966366e"
+        },
+        {
+          "title": "ПАМЯТКА.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a37bb4c62f5f56def719"
+        },
+        {
+          "title": "Извещение+№+АЗГЭ-НФ_26-7540.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b09a377fd529e6d7d7da77a"
+        }
+      ],
+      "external_id": "21000004710000030156:1",
+      "municipality": "g-o-naro-fominskiy",
+      "municipality_name": "г.о. Наро-Фоминский",
+      "organizer": "КОМИТЕТ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ МОСКОВСКОЙ ОБЛАСТИ",
+      "platform_url": null,
+      "price_minor": 17331654,
+      "procedure": "municipal",
+      "procedure_id": "21000004710000030156",
+      "region": "moskovskaya-oblast",
+      "region_name": "Московская область",
+      "right_description": "Аренда — период начальной платы уточняется в извещении",
+      "source_updated_at": "2026-11-27T16:17:59.556000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000004710000030156",
+      "status": "accepting",
+      "title": "Аукцион в отношении земельного участка с КН 50:26:0061104:612",
       "transaction": "rent_unspecified"
     },
     {
@@ -81116,6 +82244,116 @@
       "source_url": "https://torgi.gov.ru/new/public/notices/view/21000005000000035312",
       "status": "accepting",
       "title": "Продажа имущества, находящегося в собственности города Москвы, нежилое помещение по адресу: г. Москва, ул. Светланова, д. 11, корп. 2,  площадью 6,2 кв. м. (Подземный этаж № 1, помещение 71П), кадастровый номер: 77:07:0013005:15329",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
+          "address": "г. Москва, вн.тер.г. муниципальный округ Раменки, ул. Светланова, дом 11 к. 2",
+          "area_m2": 6.4,
+          "cadastral_number": null,
+          "external_id": "21000005000000035313:1:21000005000000035313:1",
+          "kind": "commercial",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Собственность субъектов РФ"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Нежилые помещения"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "согласно информационному сообщению"
+        }
+      ],
+      "category": "commercial",
+      "deadline": "2027-01-27T12:00:00Z",
+      "deposit_minor": 14693310,
+      "description": "Продажа имущества, находящегося в собственности города Москвы, нежилое помещение по адресу: г. Москва, ул. Светланова, д. 11, корп. 2, \nплощадью 6,4 кв. м. (Подземный этаж № 1, помещение 72П), кадастровый номер: 77:07:0013005:15330",
+      "documents": [
+        {
+          "title": "Нежилое помещение.Лотовая документация.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0422b4155d737ca02cae9b"
+        },
+        {
+          "title": "Нежилое помещение.Памятка победителя.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0422b56823094b65728b15"
+        },
+        {
+          "title": "Нежилое помещение.Проект договора.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0422b7155d737ca02cae9f"
+        },
+        {
+          "title": "Нежилое помещение.Распоряжение Департамента городского имущества города Москвы.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0422b7f2e2ad2586fa32d6"
+        },
+        {
+          "title": "Нежилое помещение.Форма заявки на участие.17002235.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0422b8155d737ca02caea2"
+        },
+        {
+          "title": "Нежилое помещение.Акт приема-передачи.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0422b8155d737ca02caea5"
+        },
+        {
+          "title": "Нежилое помещение.Иное.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0422b8f2e2ad2586fa32d9"
+        },
+        {
+          "title": "Нежилое помещение.Поэтажный план БТИ.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97b09dea7a6862428038"
+        },
+        {
+          "title": "Нежилое помещение.Список помещений объекта по БТИ (экспликация).17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97b07b5f61549ad6b778"
+        },
+        {
+          "title": "Нежилое помещение.Иное.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97b17b5f61549ad6b77b"
+        },
+        {
+          "title": "Нежилое помещение.Выписка ЕГРН.17002235.zip",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97b27d8acd5883409d50"
+        },
+        {
+          "title": "Нежилое помещение.Отчет об оценке.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97b77b5f61549ad6b7ac"
+        },
+        {
+          "title": "Нежилое помещение.Экспертное заключение СРО.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97b79dea7a6862428042"
+        },
+        {
+          "title": "Нежилое помещение.Справка БТИ о состоянии здания.17002235.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97b89ae4a26bdc6469ab"
+        },
+        {
+          "title": "Нежилое помещение.Фото объекта.17002235.zip",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6a9a97bd9dea7a6862428077"
+        }
+      ],
+      "external_id": "21000005000000035313:1",
+      "municipality": "vn-ter-g-munitsipalnyy-okrug-ramenki",
+      "municipality_name": "вн.тер.г. муниципальный округ Раменки",
+      "organizer": "ДЕПАРТАМЕНТ ГОРОДА МОСКВЫ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ",
+      "platform_url": null,
+      "price_minor": 146933100,
+      "procedure": "municipal",
+      "procedure_id": "21000005000000035313",
+      "region": "moskva",
+      "region_name": "Москва",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-23T11:50:08.529000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000005000000035313",
+      "status": "accepting",
+      "title": "Продажа имущества, находящегося в собственности города Москвы, нежилое помещение по адресу: г. Москва, ул. Светланова, д. 11, корп. 2,  площадью 6,4 кв. м. (Подземный этаж № 1, помещение 72П), кадастровый номер: 77:07:0013005:15330",
       "transaction": "sale"
     },
     {
@@ -98673,6 +99911,116 @@
     {
       "assets": [
         {
+          "address": "г. Москва, вн.тер.г. муниципальный округ Щербинка, ул. Маршала Савицкого, дом 26 к. 2",
+          "area_m2": 178.1,
+          "cadastral_number": null,
+          "external_id": "21000005000000035486:1:21000005000000035486:1",
+          "kind": "commercial",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Собственность субъектов РФ"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Нежилые помещения"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "согласно информационному сообщению"
+        }
+      ],
+      "category": "commercial",
+      "deadline": "2027-01-21T12:00:00Z",
+      "deposit_minor": 248590000,
+      "description": "Продажа имущества, находящегося в собственности города Москвы, нежилое помещение по адресу: г. Москва, ул. Маршала Савицкого, д. 26, корп. 2 , площадью 178,1 кв. м (Этаж №1), кадастровый номер: 77:06:0012020:16978",
+      "documents": [
+        {
+          "title": "Нежилое помещение.Иное.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f2fd529e6d7d7d6065"
+        },
+        {
+          "title": "Нежилое помещение.Иное.16966829_2.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f2b4c62f5f56deb49e"
+        },
+        {
+          "title": "Нежилое помещение.Лотовая документация.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f4fd529e6d7d7d6071"
+        },
+        {
+          "title": "Нежилое помещение.Памятка победителя.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f5ece58f45c496ed4a"
+        },
+        {
+          "title": "Нежилое помещение.Проект договора.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f5b4c62f5f56deb4a9"
+        },
+        {
+          "title": "Нежилое помещение.Распоряжение Департамента городского имущества города Москвы.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f6cf115f01379039ac"
+        },
+        {
+          "title": "Нежилое помещение.Форма заявки на участие.16966829.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f6ece58f45c496ed56"
+        },
+        {
+          "title": "Нежилое помещение.Поэтажный план БТИ.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f7fd529e6d7d7d607c"
+        },
+        {
+          "title": "Нежилое помещение.Список помещений объекта по БТИ (экспликация).16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f7ece58f45c496ed71"
+        },
+        {
+          "title": "Нежилое помещение.Иное.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f8cf115f01379039af"
+        },
+        {
+          "title": "Нежилое помещение.Выписка ЕГРН.16966829.zip",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b0963f9cf115f01379039b4"
+        },
+        {
+          "title": "Нежилое помещение.Отчет об оценке.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b096407b4c62f5f56deb526"
+        },
+        {
+          "title": "Нежилое помещение.Экспертное заключение СРО.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b096408ece58f45c496edc7"
+        },
+        {
+          "title": "Нежилое помещение.Справка БТИ о состоянии здания.16966829.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b096408b4c62f5f56deb529"
+        },
+        {
+          "title": "Нежилое помещение.Фото объекта.16966829.zip",
+          "url": "https://torgi.gov.ru/new/file-store/v1/69118fb85d7f307366359c98"
+        }
+      ],
+      "external_id": "21000005000000035486:1",
+      "municipality": "vn-ter-g-munitsipalnyy-okrug-scherbinka",
+      "municipality_name": "вн.тер.г. муниципальный округ Щербинка",
+      "organizer": "ДЕПАРТАМЕНТ ГОРОДА МОСКВЫ ПО КОНКУРЕНТНОЙ ПОЛИТИКЕ",
+      "platform_url": null,
+      "price_minor": 2485900000,
+      "procedure": "municipal",
+      "procedure_id": "21000005000000035486",
+      "region": "moskva",
+      "region_name": "Москва",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T12:29:02.047000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/21000005000000035486",
+      "status": "accepting",
+      "title": "Продажа имущества, находящегося в собственности города Москвы, нежилое помещение по адресу: г. Москва, ул. Маршала Савицкого, д. 26, корп. 2 , площадью 178,1 кв. м (Этаж №1), кадастровый номер: 77:06:0012020:16978",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
           "address": "г. Москва, вн.тер.г. муниципальный округ Северное Тушино, ул. Героев Панфиловцев, дом 9 к. 3",
           "area_m2": 96.0,
           "cadastral_number": null,
@@ -105398,6 +106746,96 @@
       "source_url": "https://torgi.gov.ru/new/public/notices/view/22000085440000001588",
       "status": "accepting",
       "title": "Продажа имущества, находящегося в оперативном управлении ГБУ \"Жилищник района Северный\", по адресу: город Москва, вн.тер.г. муниципальный округ Северный, шоссе Дмитровское, дом 165Е, корпус 6, подвал №2, машино-место 114, площадью 13,1 кв. м, кадастр",
+      "transaction": "sale"
+    },
+    {
+      "assets": [
+        {
+          "address": "г. Москва, вн.тер.г. муниципальный округ Северный, ш. Дмитровское, дом 165Е к. 6",
+          "area_m2": 13.4,
+          "cadastral_number": null,
+          "external_id": "22000085440000001589:1:22000085440000001589:1",
+          "kind": "parking",
+          "latitude": null,
+          "location_accuracy": "unknown",
+          "longitude": null
+        }
+      ],
+      "attributes": [
+        {
+          "title": "Форма собственности",
+          "value": "Собственность субъектов РФ"
+        },
+        {
+          "title": "Категория объекта источника",
+          "value": "Гаражи и машиноместа"
+        },
+        {
+          "title": "Требования к участникам",
+          "value": "Для участия в аукционе необходимо прикрепить заявку на участие в аукционе по форме Приложения 1 к информационному сообщению (документации об аукционе) и иные документы в соответствии с требованиями информационного сообщения (документации об аукционе)"
+        }
+      ],
+      "category": "parking",
+      "deadline": "2027-01-22T12:00:00Z",
+      "deposit_minor": 24388000,
+      "description": "Продажа имущества, находящегося в оперативном управлении ГБУ \"Жилищник района Северный\", по адресу: город Москва, вн.тер.г. муниципальный округ Северный, шоссе Дмитровское, дом 165Е, корпус 6, подвал №2, машино-место 117, площадью 13,4 кв. м, кадастровый номер 77:02:0025013:6795",
+      "documents": [
+        {
+          "title": "Машино-место.Лотовая документация.16962446.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098d7010c9283f3966292d"
+        },
+        {
+          "title": "Машино-место.Проект договора.16962446.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098d71b4c62f5f56deea9f"
+        },
+        {
+          "title": "Машино-место.Распоряжение Департамента городского имущества города Москвы.16962446.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098d72fd529e6d7d7d984b"
+        },
+        {
+          "title": "Машино-место.Форма заявки на участие.16962446.docx",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098d73ece58f45c49726ca"
+        },
+        {
+          "title": "Машино-место.Памятка победителя.16962446.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098d74fd529e6d7d7d984e"
+        },
+        {
+          "title": "Машино-место.Поэтажный план БТИ.16962446.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/69983c11363bae2a849bf513"
+        },
+        {
+          "title": "Машино-место.Список помещений объекта по БТИ (экспликация).16962446.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/69983c1186a6d060e7295809"
+        },
+        {
+          "title": "Машино-место.Выписка ЕГРН.16962446.zip",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098d75b4c62f5f56deeaa8"
+        },
+        {
+          "title": "Машино-место.Отчет об оценке.16962446.pdf",
+          "url": "https://torgi.gov.ru/new/file-store/v1/6b098d79fd529e6d7d7d9874"
+        },
+        {
+          "title": "Машино-место.Фото объекта.16962446.zip",
+          "url": "https://torgi.gov.ru/new/file-store/v1/69983c15ceac0a616c973056"
+        }
+      ],
+      "external_id": "22000085440000001589:1",
+      "municipality": "vn-ter-g-munitsipalnyy-okrug-severnyy",
+      "municipality_name": "вн.тер.г. муниципальный округ Северный",
+      "organizer": "ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ УЧРЕЖДЕНИЕ ГОРОДА МОСКВЫ \"ЖИЛИЩНИК РАЙОНА СЕВЕРНЫЙ\"",
+      "platform_url": null,
+      "price_minor": 121940000,
+      "procedure": "municipal",
+      "procedure_id": "22000085440000001589",
+      "region": "moskva",
+      "region_name": "Москва",
+      "right_description": "Продажа имущества",
+      "source_updated_at": "2026-11-27T14:24:13.655000Z",
+      "source_url": "https://torgi.gov.ru/new/public/notices/view/22000085440000001589",
+      "status": "accepting",
+      "title": "Продажа имущества, находящегося в оперативном управлении ГБУ \"Жилищник района Северный\", по адресу: город Москва, вн.тер.г. муниципальный округ Северный, шоссе Дмитровское, дом 165Е, корпус 6, подвал №2, машино-место 117, площадью 13,4 кв. м, кадастр",
       "transaction": "sale"
     },
     {
